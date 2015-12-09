@@ -53,3 +53,5 @@ Camping equipment:
 * waterless wash for hands
 * tent stakes
 * pillow
+* tools
+* hammer for tent stakes
