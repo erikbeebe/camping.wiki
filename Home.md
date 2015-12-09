@@ -39,7 +39,6 @@ Camping equipment:
 - chairs
 - sleeping bag
 - camelback (with water)
-- extra clothes
 - sunscreen
 - floppy hat
 - first aid kit (should be in camping box)
