@@ -1,0 +1,53 @@
+List of stuff for camping:
+
+Technology:
+
+- laptop
+- mifi
+- generator (?)
+- lanterns
+- flashlights
+- radios (be sure to charge)
+- headlamp
+- extension cord
+- gopro
+- extra batteries (AA, D cell for lanterns)
+* phone charger and cable
+
+Shooting/hunting stuff:
+
+- guns
+- ammo
+- eyes/ears
+- clay pigeons
+- steel targets
+- orange paint
+* holster
+* fishing rods
+* tackle box
+
+Food/drinks/consumables:
+
+- cooler w/ drinks
+- cooler w/ food
+- water container (5Gal)
+
+Camping equipment:
+
+- camping box of random stuff
+- tent
+- chairs
+- sleeping bag
+- camelback (with water)
+- extra clothes
+- sunscreen
+- floppy hat
+- first aid kit (should be in camping box)
+- fire starter bricks
+- lighter/matches
+- TP
+- paper towels
+* hat
+* sunglasses
+* sunscreen
+* spare shirt and flipflops
