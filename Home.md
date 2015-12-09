@@ -50,3 +50,6 @@ Camping equipment:
 * sunglasses
 * sunscreen
 * spare shirt and flipflops
+* waterless wash for hands
+* tent stakes
+* pillow
