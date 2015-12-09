@@ -55,3 +55,4 @@ Camping equipment:
 * pillow
 * tools
 * hammer for tent stakes
+* insulated yeti mug
