@@ -63,3 +63,4 @@ Camping equipment:
 * tools
 * hammer for tent stakes
 * insulated yeti mug
+* snake boots
