@@ -31,6 +31,7 @@ Shooting/hunting stuff:
 * holster
 * fishing rods
 * tackle box
+* battery (charged!) for trap machine
 
 Food/drinks/consumables:
 
