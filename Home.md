@@ -2,7 +2,7 @@ List of stuff for camping:
 
 Technology:
 
-- [ ] laptop
+- [x] laptop
 - mifi
 - generator (?)
 - lanterns
