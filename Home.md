@@ -13,6 +13,12 @@ Technology:
 - gopro
 - extra batteries (AA, D cell for lanterns)
 * phone charger and cable
+- fan
+- coffee pot
+- coffee
+- coffee filters
+- yeti mug
+- yeti can holders
 
 UTV:
 
