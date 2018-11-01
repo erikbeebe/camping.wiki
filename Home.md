@@ -70,3 +70,14 @@ Camping equipment:
 * hammer for tent stakes
 * insulated yeti mug
 * snake boots
+* air mattress
+
+Ranch Tools:
+
+* Chain saw
+* Bar oil
+* 2 stroke gas
+* Spare Chains
+* Shovel
+* Axe
+* Clippers
