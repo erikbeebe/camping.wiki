@@ -81,3 +81,4 @@ Ranch Tools:
 * Shovel
 * Axe
 * Clippers
+* 5 gallon bucket
