@@ -2,7 +2,7 @@ List of stuff for camping:
 
 Technology:
 
-- [x] laptop
+- laptop
 - mifi
 - generator (?)
 - lanterns
@@ -14,11 +14,25 @@ Technology:
 - extra batteries (AA, D cell for lanterns)
 * phone charger and cable
 - fan
+- Dewalt batteries
+- Dewalt power inverter
+
+Cooking:
+
+- Camp stove
+- Fuel for stove
+- Jetboil
 - coffee pot
 - coffee
 - coffee filters
 - yeti mug
 - yeti can holders
+- forks
+- knives
+- spoons
+- paper plates
+- aluminum foil
+- spatula
 
 UTV:
 
@@ -34,6 +48,7 @@ Shooting/hunting stuff:
 - clay pigeons
 - steel targets
 - orange paint
+- tannerite targets
 * holster
 * fishing rods
 * tackle box
@@ -44,6 +59,7 @@ Food/drinks/consumables:
 - cooler w/ drinks
 - cooler w/ food
 - water container (5Gal)
+- water dispenser for 5gal bottle
 
 Camping equipment:
 
@@ -63,6 +79,8 @@ Camping equipment:
 * sunglasses
 * sunscreen
 * spare shirt and flipflops
+* long pants
+* coat(s)
 * waterless wash for hands
 * tent stakes
 * pillow
@@ -71,14 +89,33 @@ Camping equipment:
 * insulated yeti mug
 * snake boots
 * air mattress
+* trash bags
+* medicine
+* allergy medicine
 
 Ranch Tools:
 
-* Chain saw
+* Chain saw (gas and/or electric)
 * Bar oil
-* 2 stroke gas
+* 2 stroke gas (50:1)
 * Spare Chains
 * Shovel
 * Axe
 * Clippers
 * 5 gallon bucket
+
+Grocery List Ideas:
+
+- doritos
+- chips
+- some good fresh salsa
+- modelo cans
+- good hot dogs
+- hot dog buns
+- good hamburgers
+- hamburger buns
+- cheese for burgers
+- mustard
+- ketchup
+- coffee beans
+- a few potatos to make potato packets
